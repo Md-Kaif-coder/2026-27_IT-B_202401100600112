@@ -1,0 +1,20 @@
+# Backend (Java / Maven)
+backend/target/
+backend/*.log
+*.class
+*.jar
+*.war
+
+# Frontend (Next.js / Node)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/*.tsbuildinfo
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
